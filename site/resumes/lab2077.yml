@@ -9,8 +9,8 @@ skin: "blue"
 basic_info:
 
     # Your full name
-    first_name: Luis
-    last_name: Alpizar
+    first_name: Luis 
+    last_name: Alpizar B
     
     # Define yourself in 4-5 words
     motto: Estudiante de Programacion
